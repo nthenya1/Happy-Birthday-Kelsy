@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Kelsy!</title>
+    <style>
+        /* Google Fonts for cursive style */
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+        body {
+            background: linear-gradient(135deg, #ff6b81, #ff9a76); /* Fiery Sunset + Bold Berry gradient */
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #ff2d95; /* Bold Berry */
+        }
+
+        p {
+            font-family: 'Pacifico', cursive;
+            font-size: 1.5em;
+            line-height: 1.6em;
+            color: #ff8c42; /* Fiery Sunset */
+            min-height: 200px; /* reserve space for text */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy Birthday Kelsy</h1>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        const message = "Hey Kelsy! Happy belated birthday 🎉 I hope your day yesterday was amazing and full of all the things that make you happiest...even though we’ve only known each other a short time,..I’m really glad we met.. you’re such a fun and genuine person...can’t wait to hang out more and make some more memories together";
+
+        const messageElement = document.getElementById("message");
+        let index = 0;
+
+        function typeWriter() {
+            if (index < message.length) {
+                messageElement.innerHTML += message.charAt(index);
+                index++;
+                setTimeout(typeWriter, 50); // 50ms delay between characters
+            }
+        }
+
+        // Start typing after a short delay
+        setTimeout(typeWriter, 500);
+    </script>
+</body>
+</html>
